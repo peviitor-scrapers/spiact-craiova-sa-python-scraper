@@ -3,9 +3,15 @@
   "company": "SPIACT CRAIOVA S.A.",
   "brand": "SPIACT",
   "status": "activ",
-  "location": ["Craiova"],
-  "website": ["https://spiact.ro"],
-  "career": ["https://spiact.ro/angajari/"],
+  "location": [
+    "Craiova"
+  ],
+  "website": [
+    "https://spiact.ro"
+  ],
+  "career": [
+    "https://spiact.ro/angajari/"
+  ],
   "scraperFile": "https://github.com/peviitor-scrapers/spiact-craiova-sa-python-scraper",
   "ownJobUrlPrefix": "https://spiact.ro/angajari/"
 }
