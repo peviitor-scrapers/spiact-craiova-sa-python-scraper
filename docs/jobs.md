@@ -7,14 +7,14 @@
 | CIF | 14452049 |
 | Brand | SPIACT |
 | Status | activ |
-| Location | JUD. DOLJ, MUN. CRAIOVA, ALEEA 1 DEPOULUI, NR.10 |
+| Location | Craiova |
 | Website | [https://spiact.ro](https://spiact.ro) |
 | Careers | [https://spiact.ro/angajari/](https://spiact.ro/angajari/) |
-| Last Scraped | 2027-01-01 |
+| Last Scraped | 2027-01-02 |
 
 ## Current Job Listings (3)
 
-_Generated: 2027-01-01T14:42:01.331239+00:00_
+_Generated: 2027-01-02T12:56:23.270250+00:00_
 
 ### Sef Santier
 
